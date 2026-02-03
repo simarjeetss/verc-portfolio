@@ -24,7 +24,7 @@ export function Contact() {
           </a>
           <div className="flex items-center gap-6">
             <a
-              href="https://github.com/simarjeet-singh"
+              href="https://github.com/simarjeetss"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors text-sm"
@@ -32,7 +32,7 @@ export function Contact() {
               GitHub
             </a>
             <a
-              href="https://linkedin.com/in/simarjeet-singh"
+              href="https://linkedin.com/in/simarjeetss529"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors text-sm"
