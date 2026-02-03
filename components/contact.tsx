@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react"
 export function Contact() {
   return (
     <section id="contact" className="py-32 px-6 md:px-12 lg:px-24 border-t border-border">
-      <div className="max-w-4xl">
+      <div className="max-w-6xl mx-auto">
         <p className="text-muted-foreground text-sm tracking-widest uppercase mb-4">
           Contact
         </p>

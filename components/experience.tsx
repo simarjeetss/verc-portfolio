@@ -45,14 +45,14 @@ const experiences = [
 export function Experience() {
   return (
     <section id="experience" className="py-32 px-6 md:px-12 lg:px-24 border-t border-border">
-      <div className="max-w-4xl">
+      <div className="max-w-6xl mx-auto">
         <p className="text-muted-foreground text-sm tracking-widest uppercase mb-4">
           Experience
         </p>
         <h2 className="text-2xl md:text-3xl font-light tracking-tight mb-16">
           Where I&apos;ve worked
         </h2>
-        <div className="space-y-16">
+        <div className="space-y-16 max-w-4xl">
           {experiences.map((exp, index) => (
             <div key={index} className="group">
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-2 mb-4">
