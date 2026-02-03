@@ -39,6 +39,14 @@ export function Contact() {
             >
               LinkedIn
             </a>
+            <a
+              href="https://x.com/simarjeetss529"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors text-sm"
+            >
+              Twitter
+            </a>
           </div>
         </div>
       </div>
