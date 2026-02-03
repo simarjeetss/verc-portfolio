@@ -26,7 +26,7 @@ export function Navigation() {
         scrolled ? "bg-background/80 backdrop-blur-md border-b border-border" : ""
       }`}
     >
-      <nav className="flex items-center justify-between px-6 md:px-12 lg:px-24 py-6">
+      <nav className="max-w-6xl mx-auto flex items-center justify-between px-6 md:px-12 lg:px-24 py-6">
         <a href="#" className="text-sm font-medium tracking-tight">
           SS
         </a>
